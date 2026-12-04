@@ -80,3 +80,13 @@ Android_Packer_Frezrik_Jiagu_Native_Loader libjiagu_64.so
 
 ## 6. Responsible Disclosure & Mitigation
 All extracted IOCs, encrypted malware samples, and infrastructure details have been responsibly reported to **CyberSecurity Malaysia (Cyber999)** and the upstream hosting abuse teams (`CTG Server Ltd.` / `RACKIP`).
+---
+
+## 🛡️ Responsible Disclosure & Response Timeline
+
+To mitigate potential harm to end-users, the Indicators of Compromise (IOCs) and technical findings from this analysis were formally reported to Malaysia's national incident response center and relevant infrastructure abuse teams.
+
+* **2026-12-02:** Submitted full threat intelligence report, sample hashes, and C2 infrastructure IOCs to **Malaysia Computer Emergency Response Team (MyCERT / Cyber999)** under CyberSecurity Malaysia and relevant abuse contacts.
+* **2026-12-04:** Received official confirmation from **MyCERT** (Reference ID: `MyCERT-2026120110165`) confirming that the report was validated and action was taken to notify and advise the respective parties.
+
+> *Disclaimer: This repository is published strictly for educational, threat intelligence sharing, and defensive research purposes.*
