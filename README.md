@@ -13,7 +13,7 @@ This repository contains static reverse engineering write-ups, Indicators of Com
 | Case | Campaign / Packer Family | Key Technical Mechanisms | C2 / Dropper IOC | Artifacts & Detection |
 | :--- | :--- | :--- | :--- | :--- |
 | **Case 01** | **Frezrik-Jiagu + Flutter Stealer** (`hvjprkohLJ.apk`) | Server-side polymorphic dropper, `AES-256-CBC` (`tiny-AES-c`), fileless `InMemoryDexClassLoader`, background GPS & SMS harvesting. Reported to MyCERT (`MyCERT-2026120110165`). | `http://27.124.12` (Hong Kong) | [YARA Rule](./Android_TrojanSpy_FrezrikFlutter.yar) |
-| **Case 02** | **iApp / Dex2C + OrangeSuper Stealer** (`近遇.APK`) | Polymorphic package/`.so` naming, Dex2C native virtualization (`i.app.applicationMain`), sensor anti-sandbox, custom stream-cipher C2 config, `NotificationListenerService` + `AES-128-ECB` exfiltration. | `http://52.195.168` (AWS Tokyo) | [Full Write-Up](./Writeup_iApp_OrangeSuper_Stealer.md) · [YARA Rule](./Android_TrojanSpy_iApp_OrangeSuper.yar) · [Decryptor](./decode_orangesuper.py) |
+| **Case 02** | **iApp / Dex2C + OrangeSuper Stealer** (`近遇.APK`) | Polymorphic package/`.so` naming, Dex2C native virtualization (`i.app.applicationMain`), sensor anti-sandbox, custom stream-cipher C2 config, `NotificationListenerService` + `AES-128-ECB` exfiltration.  Reported to AWS Trust & Safety (`Case #179649765200118`) & MyCERT. | `http://52.195.168.49/api.php` (AWS Tokyo) | [Full Write-Up](./Writeup_iApp_OrangeSuper_Stealer.md) · [YARA Rule](./Android_TrojanSpy_iApp_OrangeSuper.yar) · [Decryptor](./decode_orangesuper.py) |
 
 ---
 
